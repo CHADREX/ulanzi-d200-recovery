@@ -238,3 +238,29 @@ If still stuck:
 ✓ Connects to Ulanzi Studio  
 
 **You're done!** 🎉
+
+---
+ 
+## Acknowledgments
+ 
+**This guide is based on official Ulanzi technical support troubleshooting procedures.**
+ 
+This recovery method was confirmed and provided by Ulanzi's official support team in response to known issues with D200 H3 revision (serial 01...) after firmware 2.0.3 update.
+ 
+### Contact Ulanzi Support
+ 
+For additional assistance or if issues persist after following this guide:
+ 
+**Email:** ustudioservice@ulanzi.com
+ 
+**Include in your message:**
+- Serial number (from back of device)
+- Board version (V2.0_0121A)
+- Chip type (RK3308H3)
+- Steps you've completed
+- Any error messages received
+Ulanzi support team typically responds within 24-48 hours.
+ 
+---
+ 
+**Note:** This is a community guide based on official Ulanzi documentation. For the most up-to-date information, always refer to official Ulanzi support channels.
