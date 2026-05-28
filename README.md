@@ -10,6 +10,9 @@
 
 ## Pre-Prepared Build Structure
 
+MEGA 341MB
+https://mega.nz/file/P75jibqZ#6EbK_I3O55v4wJjWX82z9RCU50rOyi7esTlxHrmSGu4
+
 Your build folder should contain:
 
 ```
